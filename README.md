@@ -1,2 +1,29 @@
-# DSA210-Fall2026-Project
-DSA210 Course-Fall2026-Project
+# Exam Mode
+##Do my phone and my credit card know when I have an exam?
+**DSA210-Introduction to Data Science-Fall 2026- Yağmur Özkan**
+>This project is in progress. I will update this page as I go.
+
+## The idea
+During exam weeks, it feels like my whole routine changes, not just how much I study. I think I buy more coffee, I walk less and I sleep at different times. In this project I want to check if this feeling actually true, using my own data.
+
+My main question is:**do exam periods leave a mesaurable mark on the daily data that my phone and my credit card collect about me?**
+
+## Data sources(all of them are mine)
+|Source|What I will use| Time period|
+|---|---|---|
+|Credit card statements|Coffee purchases((Starbucks, Coffy, other cafes) | Dec 2025 - Nov 2026 |
+| Apple Health (iPhone and Apple Watch) | Steps, time of my first and last steps of the day, steps at night, headphone use, walking speed | since 2018 |
+| SUCourse announcements | Dates of my midterms and finals | Dec 2025 - Nov 2026 |
+## Hypothesis
+On exam days and the 3 days before them,**I buy more coffee** than on normal days during the semester.
+I will also look at some other signals to explore: number of steps, sleep pattern(time of first and last step),headphone use walking speed.
+ ## Plan
+ | # | Question | Method |
+|---|---|---|
+| Q1 | Which of my daily signals change during exam periods? | Permutation tests, correction for multiple testing |
+| Q2 | Can a model guess if I am in an exam period just by looking at my daily data? | Classification models |
+| Q3 | Do my days form natural groups without any labels? | Clustering, PCA |
+| Q4 | Does coffee make me walk more, or is it just because I am on campus? | Causal inference |
+
+## Privacy
+I will **not** upload my raw data (bank statements and the Apple Health export) to this repo. The repo will only have cleaned daily summary tables.
