@@ -1,0 +1,8 @@
+#Raw personal data(bank statements, Apple Health export) is never uploaded
+data/raw/
+data/interim/
+*.xml
+*.docx
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
