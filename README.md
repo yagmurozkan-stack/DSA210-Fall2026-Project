@@ -14,6 +14,9 @@ My main question is: **do exam periods leave a measurable mark on the daily data
 |Credit card statements|Coffee purchases (Starbucks, Coffy, other cafes) | Dec 2025 - Nov 2026 |
 | Apple Health (iPhone and Apple Watch) | Steps, time of my first and last steps of the day, steps at night, headphone use, walking speed | since 2018 |
 | SUCourse announcements | Dates of my midterms and finals | Dec 2025 - Nov 2026 |
+
+**How I collected the data:** My bank only gave my credit card statements as screenshots, so I turned them into a table using OCR (text recognition, which we did not cover in class) and checked the small, hard-to-read screenshots by hand. My Apple Health export was one 420 MB file, so I read it line by line in Python. I took my exam dates from SUCourse announcements. The raw data stays on my computer; the repo only has the daily tables in `data/processed/`.
+
 ## Hypothesis
 On exam days and the 3 days before them, **I buy more coffee** than on normal days during the semester.
 I will also look at some other signals to explore: number of steps, sleep pattern (time of first and last step), headphone use and walking speed.
