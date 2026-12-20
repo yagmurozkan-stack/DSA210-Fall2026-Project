@@ -20,13 +20,14 @@ My main question is: **do exam periods leave a measurable mark on the daily data
 ## Hypothesis
 On exam days and the 3 days before them, **I buy more coffee** than on normal days during the semester.
 I will also look at some other signals to explore: number of steps, sleep pattern (time of first and last step), headphone use and walking speed.
- ## Plan
- | # | Question | Method |
+## Plan
+| # | Question | Method |
 |---|---|---|
 | Q1 | Which of my daily signals change during exam periods? | Permutation tests, correction for multiple testing |
 | Q2 | Can a model guess if I am in an exam period just by looking at my daily data? | Classification models |
 | Q3 | Do my days form natural groups without any labels? | Clustering, PCA |
 | Q4 | Does coffee make me walk more, or is it just because I am on campus? | Causal inference |
+
 ## First results (Q1)
 
 I compared exam-window days (exam day and the 3 days before) with normal semester days, using a randomization test.
