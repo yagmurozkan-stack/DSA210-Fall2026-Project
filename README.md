@@ -44,6 +44,25 @@ The surprise for me was headphones. I thought I would listen to more music while
 
 Full analysis: [notebooks/01_Q1_exam_period_tests.ipynb](notebooks/01_Q1_exam_period_tests.ipynb)
 
+## Q2: Can a model guess my exam days?
+
+I trained models on my past two terms (Fall 2025 and Spring 2026) and tested them on my newest term (Fall 2026). I did not shuffle the days, because days around an exam look very similar and the test would be too easy.
+
+| Model | Recall | F1 (test by time) | F1 (shuffled days) |
+|---|---|---|---|
+| Baseline (always "normal") | 0.00 | 0.00 | - |
+| Logistic regression | 0.07 | 0.10 | 0.37 |
+| k-NN (k = 15) | 0.29 | 0.31 | 0.48 |
+| Decision tree (depth 6) | 0.29 | 0.30 | 0.49 |
+| Random forest | 0.07 | 0.10 | 0.46 |
+
+The baseline has 77% accuracy but finds no exam days, so I looked at recall and F1 instead. The best models find about 4 of my 14 exam-window days. With shuffled days all models look much better, but this is misleading. My answer: my data shows some signs of exams, but my old terms are not enough to predict a new term, partly because my coffee habit changed in Fall 2026.
+
+![Q2 models](figures/q2_models.png)
+
+Full analysis: [notebooks/02_Q2_classification.ipynb](notebooks/02_Q2_classification.ipynb)
+
+
 
 ## Privacy
 I will **not** upload my raw data (bank statements and the Apple Health export) to this repo. The repo will only have cleaned daily summary tables.
