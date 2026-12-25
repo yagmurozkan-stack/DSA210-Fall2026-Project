@@ -26,7 +26,7 @@ I will also look at some other signals to explore: number of steps, sleep patter
 | Q1 | Which of my daily signals change during exam periods? | Permutation tests, correction for multiple testing |
 | Q2 | Can a model guess if I am in an exam period just by looking at my daily data? | Classification models |
 | Q3 | Do my days form natural groups without any labels? | Clustering, PCA |
-| Q4 | Does coffee make me walk more, or is it just because I am on campus? | Causal inference |
+| Q4 | Do exams really make me drink more coffee, or is it something else? | Causal inference (propensity score, IPW) |
 
 ## First results (Q1)
 
@@ -75,7 +75,23 @@ The clusters match the semester (ARI 0.19) much more than exams (ARI 0.01). In t
 ![Q3 PCA](figures/q3_pca.png)
 
 Full analysis: [notebooks/03_Q3_clustering.ipynb](notebooks/03_Q3_clustering.ipynb)
+## Q4: Do exams really make me drink more coffee?
 
+Q1 only showed an association. Here I used the causal inference tools from the lecture (propensity score, weighting and an outcome model) to adjust for two confounders: the term (each term had a different number of exams and a different coffee habit) and the weekend (many midterms are on weekends). I did not adjust for being on campus, because exams bring me to campus, so it is part of the effect (a mediator).
+
+| Method | Extra coffees per day in the exam window |
+|---|---|
+| Naive comparison | +0.40 |
+| Weighting (IPW) | +0.40 |
+| Outcome model | +0.39 |
+
+After adjusting, the effect stays the same, so the term and the weekend do not explain my extra coffee. But it is not the same every term: +0.85 in Fall 2025, +0.52 in Spring 2026 and -0.25 in Fall 2026.
+
+I also found a good warning example in my own data. In the semester, coffee days have almost twice as many steps, but in the breaks coffee days have fewer steps. So coffee does not make me walk. Being on campus drives both.
+
+![Q4 estimates](figures/q4_estimates.png)
+
+Full analysis: [notebooks/04_Q4_causal.ipynb](notebooks/04_Q4_causal.ipynb)
 
 ## Privacy
 I will **not** upload my raw data (bank statements and the Apple Health export) to this repo. The repo will only have cleaned daily summary tables.
