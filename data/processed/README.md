@@ -22,7 +22,7 @@ These are the only data files in the repo. They are daily summaries, my raw data
 | `headphone_min` | Minutes of headphone use |
 | `headphone_dba` | Average headphone loudness (empty if no headphones that day) |
 | `walking_speed` | Median walking speed (km/h) |
-| `in_semester` | 1 if the day is in a semester |
-| `weekend` | 1 if Saturday or Sunday |
-| `exam_day` | 1 if I had an exam that day |
-| `exam_window` | 1 if exam day or one of the 3 days before |
+| `in_semester` | True if the day is in a semester |
+| `weekend` | True if Saturday or Sunday |
+| `exam_day` | True if I had an exam that day |
+| `exam_window` | True if exam day or one of the 3 days before |
