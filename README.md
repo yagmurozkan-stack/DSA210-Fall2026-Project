@@ -61,8 +61,10 @@ The baseline has 77% accuracy but finds no exam days, so I looked at recall and 
 ![Q2 models](figures/q2_models.png)
 
 Full analysis: [notebooks/02_Q2_classification.ipynb](notebooks/02_Q2_classification.ipynb)
-## Q3:Do my days form natural groups?
-Here I gave k_means only my daily signals, with no exam labels.The silhouette scores were low (around 0.2), so the groups are not very clean, but with k = 3 they are easy to describe:
+
+## Q3: Do my days form natural groups?
+
+Here I gave k-means only my daily signals, with no exam labels. The silhouette scores were low (around 0.2), so the groups are not very clean, but with k = 3 they are easy to describe:
 
 | Cluster | Days | What kind of day | In semester |
 |---|---|---|---|
@@ -75,6 +77,7 @@ The clusters match the semester (ARI 0.19) much more than exams (ARI 0.01). In t
 ![Q3 PCA](figures/q3_pca.png)
 
 Full analysis: [notebooks/03_Q3_clustering.ipynb](notebooks/03_Q3_clustering.ipynb)
+
 ## Q4: Do exams really make me drink more coffee?
 
 Q1 only showed an association. Here I used the causal inference tools from the lecture (propensity score, weighting and an outcome model) to adjust for two confounders: the term (each term had a different number of exams and a different coffee habit) and the weekend (many midterms are on weekends). I did not adjust for being on campus, because exams bring me to campus, so it is part of the effect (a mediator).
