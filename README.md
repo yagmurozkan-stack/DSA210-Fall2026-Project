@@ -61,7 +61,20 @@ The baseline has 77% accuracy but finds no exam days, so I looked at recall and 
 ![Q2 models](figures/q2_models.png)
 
 Full analysis: [notebooks/02_Q2_classification.ipynb](notebooks/02_Q2_classification.ipynb)
+## Q3:Do my days form natural groups?
+Here I gave k_means only my daily signals, with no exam labels.The silhouette scores were low (around 0.2), so the groups are not very clean, but with k = 3 they are easy to describe:
 
+| Cluster | Days | What kind of day | In semester |
+|---|---|---|---|
+| 0 | 155 | Campus day: almost 2 coffees, about 7,700 steps, bed around 1 am | 88% |
+| 1 | 29 | Very active day: about 15,800 steps, many steps at night | 45% |
+| 2 | 179 | Quiet day at home: almost no coffee, about 5,000 steps, bed before midnight | 40% |
+
+The clusters match the semester (ARI 0.19) much more than exams (ARI 0.01). In the PCA picture, exam days do not form their own group. They sit inside the campus days. So the biggest difference in my life is campus vs home, not exam vs normal.
+
+![Q3 PCA](figures/q3_pca.png)
+
+Full analysis: [notebooks/03_Q3_clustering.ipynb](notebooks/03_Q3_clustering.ipynb)
 
 
 ## Privacy
