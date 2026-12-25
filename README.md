@@ -1,7 +1,14 @@
 # Exam Mode
 ## Do my phone and my credit card know when I have an exam?
 **DSA210-Introduction to Data Science-Fall 2026- Yağmur Özkan**
->This project is in progress. I will update this page as I go.
+> **Key findings in 30 seconds**
+> - In my exam windows (exam day + 3 days before) I buy **33% more coffee** (1.59 vs 1.19 a day) and use my **headphones half as much**.
+> - The coffee effect survives a causal adjustment for term and weekend (+0.40 coffees a day), **but it flipped in Fall 2026**, so it is not a fixed habit.
+> - Coffee does not make me walk more. **Being on campus** drives both, and the real split in my year is campus days vs home days, not exam vs normal days.
+> - Because of this, a model trained on my old terms can find only about 4 of 14 exam-window days in my new term.
+
+![My year: weekly coffee and headphones with my exams](figures/overview.png)
+
 
 ## The idea
 During exam weeks, it feels like my whole routine changes, not just how much I study. I think I buy more coffee, I walk less and I sleep at different times. In this project I want to check if this feeling is actually true, using my own data.
