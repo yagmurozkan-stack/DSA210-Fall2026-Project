@@ -103,5 +103,26 @@ I also found a good warning example in my own data. In the semester, coffee days
 
 Full analysis: [notebooks/04_Q4_causal.ipynb](notebooks/04_Q4_causal.ipynb)
 
+## Limitations
+
+- I have only one year of data: 221 semester days and 26 exams. Some results could change with more data.
+- My coffee count only sees card payments. Coffee I paid in cash or that a friend bought is missing.
+- My exam window (exam day + 3 days before) is my own choice. A different window could give different numbers.
+- The causal result is only as good as my confounders. Stress or how hard a course was could affect both exams and coffee, and I could not measure them.
+- This is the data of one person (me), so the results are not true for students in general.
+
+## What I would do next
+
+- Add sleep data from Apple Watch, to check if I really sleep less before exams.
+- Try a different exam window (for example 7 days before) to see if the results change.
+- Collect one more term to see if the Fall 2026 change in my coffee habit stays.
+
+## How to run
+
+1. Put your own raw files in `data/raw/` (they are not in this repo).
+2. Run the scripts in `src/` in order (01 to 04). They make the tables in `data/processed/`.
+3. Open the notebooks in `notebooks/` (I used Google Colab) and upload `daily_data.csv` before running them.
+
+
 ## Privacy
-I will **not** upload my raw data (bank statements and the Apple Health export) to this repo. The repo will only have cleaned daily summary tables.
+I did **not** upload my raw data (bank statements and the Apple Health export) to this repo. The repo only has cleaned daily summary tables.
