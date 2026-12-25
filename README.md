@@ -16,7 +16,7 @@ During exam weeks, it feels like my whole routine changes, not just how much I s
 My main question is: **do exam periods leave a measurable mark on the daily data that my phone and my credit card collect about me?**
 
 ## Data sources (all of them are mine)
-|Source|What I will use| Time period|
+|Source|What I used| Time period|
 |---|---|---|
 |Credit card statements|Coffee purchases (Starbucks, Coffy, other cafes) | Dec 2025 - Nov 2026 |
 | Apple Health (iPhone and Apple Watch) | Steps, time of my first and last steps of the day, steps at night, headphone use, walking speed | since 2018 |
@@ -26,7 +26,7 @@ My main question is: **do exam periods leave a measurable mark on the daily data
 
 ## Hypothesis
 On exam days and the 3 days before them, **I buy more coffee** than on normal days during the semester.
-I will also look at some other signals to explore: number of steps, sleep pattern (time of first and last step), headphone use and walking speed.
+I also looked at some other signals: number of steps, sleep pattern (time of first and last step), headphone use and walking speed.
 ## Plan
 | # | Question | Method |
 |---|---|---|
@@ -35,7 +35,7 @@ I will also look at some other signals to explore: number of steps, sleep patter
 | Q3 | Do my days form natural groups without any labels? | Clustering, PCA |
 | Q4 | Do exams really make me drink more coffee, or is it something else? | Causal inference (propensity score, IPW) |
 
-## First results (Q1)
+## Q1: Which of my daily signals change during exams?
 
 I compared exam-window days (exam day and the 3 days before) with normal semester days, using a randomization test.
 
