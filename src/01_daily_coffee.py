@@ -4,9 +4,9 @@ Step 1 - Count how many coffees I bought each day.
 Input : data/raw/card_transactions.csv   (my credit card transactions, PRIVATE, not on GitHub)
 Output: data/processed/daily_coffee.csv  (one row per day: date, coffee_count)
 
-My bank only gave me my credit card statements as screenshots, so I first turned
-them into a table with OCR (text recognition) and checked the small, hard-to-read
-screenshots by hand. This script starts from that table.
+My bank only gave me my credit card statements as screenshots, so I used a text
+recognition tool to turn them into a table and checked the hard-to-read ones by
+hand. This script starts from that table.
 
 My rules for what counts as coffee:
   - coffee:      Starbucks (SBX / SBUX), Coffy, and places with "coffee", "kahve",
