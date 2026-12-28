@@ -9,6 +9,7 @@
 
 ![My year: weekly coffee and headphones with my exams](figures/overview.png)
 
+**Slides:** [Exam_Mode_slides.pdf](Exam_Mode_slides.pdf)
 
 ## The idea
 During exam weeks, it feels like my whole routine changes, not just how much I study. I think I buy more coffee, I walk less and I sleep at different times. In this project I want to check if this feeling is actually true, using my own data.
