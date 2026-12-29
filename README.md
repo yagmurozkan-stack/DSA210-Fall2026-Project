@@ -111,6 +111,7 @@ Full analysis: [notebooks/04_Q4_causal.ipynb](notebooks/04_Q4_causal.ipynb)
 - My exam window (exam day + 3 days before) is my own choice. A different window could give different numbers.
 - The causal result is only as good as my confounders. Stress or how hard a course was could affect both exams and coffee, and I could not measure them.
 - This is the data of one person (me), so the results are not true for students in general.
+- Fall 2026 has only 5 exams and no finals yet (my data ends in late November), so the -0.25 for that term is a noisy estimate. It shows the effect was not there this term, not that it is reversed for sure.
 
 ## What I would do next
 
